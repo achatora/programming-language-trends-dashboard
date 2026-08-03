@@ -1,0 +1,7 @@
+backend/bin/
+frontend/dist/
+frontend/node_modules/
+.env
+infra/.env
+.DS_Store
+coverage.out

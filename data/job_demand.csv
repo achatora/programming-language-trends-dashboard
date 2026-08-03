@@ -1,0 +1,176 @@
+language,year,source,region,industry_sector,experience_level,job_postings,salary_min_usd,salary_max_usd
+Assembly Language,2024,Job Postings,United States,Software & IT,Associate,100,38841.17,50676.38
+Assembly Language,2024,Job Postings,United States,Software & IT,Director,8,64341.00,109010.42
+Assembly Language,2024,Job Postings,United States,Software & IT,Entry level,352,52660.00,78239.59
+Assembly Language,2024,Job Postings,United States,Software & IT,Internship,17,24020.50,32027.65
+Assembly Language,2024,Job Postings,United States,Software & IT,Mid-Senior level,338,79290.00,111522.89
+Assembly Language,2024,Job Postings,United States,Software & IT,Not Specified,174,68885.52,97874.98
+C,2024,Job Postings,United States,Software & IT,Associate,179,68514.10,92784.82
+C,2024,Job Postings,United States,Software & IT,Director,90,164287.94,230807.52
+C,2024,Job Postings,United States,Software & IT,Entry level,576,68524.90,95766.39
+C,2024,Job Postings,United States,Software & IT,Executive,21,227068.86,266813.57
+C,2024,Job Postings,United States,Software & IT,Internship,29,10745.33,10868.44
+C,2024,Job Postings,United States,Software & IT,Mid-Senior level,1041,90710.65,135382.44
+C,2024,Job Postings,United States,Software & IT,Not Specified,624,451421.58,644352.08
+C#,2024,Job Postings,United States,Software & IT,Associate,3,112500.00,142500.00
+C#,2024,Job Postings,United States,Software & IT,Director,1,200000.00,200000.00
+C#,2024,Job Postings,United States,Software & IT,Entry level,9,49572.50,82675.00
+C#,2024,Job Postings,United States,Software & IT,Mid-Senior level,32,69903.77,89108.36
+C#,2024,Job Postings,United States,Software & IT,Not Specified,19,106222.22,163511.11
+C++,2024,Job Postings,United States,Software & IT,Associate,18,46523.38,61653.88
+C++,2024,Job Postings,United States,Software & IT,Director,4,134600.00,219000.00
+C++,2024,Job Postings,United States,Software & IT,Entry level,19,94438.75,138566.25
+C++,2024,Job Postings,United States,Software & IT,Executive,1,,
+C++,2024,Job Postings,United States,Software & IT,Mid-Senior level,64,107595.19,172264.27
+C++,2024,Job Postings,United States,Software & IT,Not Specified,38,112321.33,157181.60
+COBOL,2024,Job Postings,United States,Software & IT,Associate,4,20030.00,33380.00
+COBOL,2024,Job Postings,United States,Software & IT,Director,1,,
+COBOL,2024,Job Postings,United States,Software & IT,Entry level,12,70345.20,126555.60
+COBOL,2024,Job Postings,United States,Software & IT,Mid-Senior level,50,63945.79,88964.42
+COBOL,2024,Job Postings,United States,Software & IT,Not Specified,31,71221.52,97713.00
+Dart,2024,Job Postings,United States,Software & IT,Associate,1,35.00,38.00
+Dart,2024,Job Postings,United States,Software & IT,Entry level,1,,
+Dart,2024,Job Postings,United States,Software & IT,Executive,1,,
+Dart,2024,Job Postings,United States,Software & IT,Mid-Senior level,6,111666.67,161750.00
+Dart,2024,Job Postings,United States,Software & IT,Not Specified,2,,
+Fortran,2024,Job Postings,United States,Software & IT,Associate,1,85000.00,100000.00
+Fortran,2024,Job Postings,United States,Software & IT,Entry level,10,70000.00,90000.00
+Fortran,2024,Job Postings,United States,Software & IT,Mid-Senior level,5,115550.00,170800.00
+Fortran,2024,Job Postings,United States,Software & IT,Not Specified,4,,
+Go,2024,Job Postings,United States,Software & IT,Associate,220,62165.23,81381.86
+Go,2024,Job Postings,United States,Software & IT,Director,99,152212.38,219004.95
+Go,2024,Job Postings,United States,Software & IT,Entry level,618,68158.66,99760.74
+Go,2024,Job Postings,United States,Software & IT,Executive,24,294525.00,384375.00
+Go,2024,Job Postings,United States,Software & IT,Internship,33,11362.82,11373.18
+Go,2024,Job Postings,United States,Software & IT,Mid-Senior level,1365,91747.22,135581.78
+Go,2024,Job Postings,United States,Software & IT,Not Specified,690,95429.49,138881.03
+Groovy,2024,Job Postings,United States,Software & IT,Associate,2,60025.00,65026.50
+Groovy,2024,Job Postings,United States,Software & IT,Entry level,14,78869.17,106085.83
+Groovy,2024,Job Postings,United States,Software & IT,Mid-Senior level,52,88775.42,135103.75
+Groovy,2024,Job Postings,United States,Software & IT,Not Specified,12,160000.00,254300.00
+HTML/CSS,2024,Job Postings,United States,Software & IT,Associate,71,40848.07,48707.40
+HTML/CSS,2024,Job Postings,United States,Software & IT,Director,8,168933.33,225766.67
+HTML/CSS,2024,Job Postings,United States,Software & IT,Entry level,221,81456.40,114879.57
+HTML/CSS,2024,Job Postings,United States,Software & IT,Executive,5,256666.67,300000.00
+HTML/CSS,2024,Job Postings,United States,Software & IT,Internship,5,,
+HTML/CSS,2024,Job Postings,United States,Software & IT,Mid-Senior level,534,79190.11,110704.32
+HTML/CSS,2024,Job Postings,United States,Software & IT,Not Specified,541,75893.16,113085.30
+Java,2024,Job Postings,United States,Software & IT,Associate,109,64962.93,85574.45
+Java,2024,Job Postings,United States,Software & IT,Director,30,174414.29,209867.86
+Java,2024,Job Postings,United States,Software & IT,Entry level,363,82791.86,116228.95
+Java,2024,Job Postings,United States,Software & IT,Executive,15,178363.71,297144.29
+Java,2024,Job Postings,United States,Software & IT,Internship,11,40009.50,40026.50
+Java,2024,Job Postings,United States,Software & IT,Mid-Senior level,1189,87624.31,126683.28
+Java,2024,Job Postings,United States,Software & IT,Not Specified,762,111407.14,170710.30
+JavaScript,2024,Job Postings,United States,Software & IT,Associate,75,63861.60,81791.76
+JavaScript,2024,Job Postings,United States,Software & IT,Director,14,200257.14,300785.71
+JavaScript,2024,Job Postings,United States,Software & IT,Entry level,275,82981.99,121384.97
+JavaScript,2024,Job Postings,United States,Software & IT,Executive,5,,
+JavaScript,2024,Job Postings,United States,Software & IT,Internship,9,,
+JavaScript,2024,Job Postings,United States,Software & IT,Mid-Senior level,967,89692.55,130964.94
+JavaScript,2024,Job Postings,United States,Software & IT,Not Specified,741,96294.95,139540.55
+Julia,2024,Job Postings,United States,Software & IT,Entry level,2,140000.00,165000.00
+Julia,2024,Job Postings,United States,Software & IT,Executive,2,130000.00,150000.00
+Julia,2024,Job Postings,United States,Software & IT,Mid-Senior level,5,126666.67,146666.67
+Julia,2024,Job Postings,United States,Software & IT,Not Specified,4,133900.00,166400.00
+Kotlin,2024,Job Postings,United States,Software & IT,Associate,7,100000.00,140000.00
+Kotlin,2024,Job Postings,United States,Software & IT,Entry level,19,108314.00,166620.00
+Kotlin,2024,Job Postings,United States,Software & IT,Internship,1,,
+Kotlin,2024,Job Postings,United States,Software & IT,Mid-Senior level,67,85300.59,116001.71
+Kotlin,2024,Job Postings,United States,Software & IT,Not Specified,42,95275.89,136554.44
+Lua,2024,Job Postings,United States,Software & IT,Entry level,3,,
+Lua,2024,Job Postings,United States,Software & IT,Mid-Senior level,8,,
+Lua,2024,Job Postings,United States,Software & IT,Not Specified,7,,
+MATLAB,2024,Job Postings,United States,Software & IT,Associate,17,55242.86,78441.14
+MATLAB,2024,Job Postings,United States,Software & IT,Director,2,180000.00,220000.00
+MATLAB,2024,Job Postings,United States,Software & IT,Entry level,74,96363.65,127252.35
+MATLAB,2024,Job Postings,United States,Software & IT,Executive,1,,
+MATLAB,2024,Job Postings,United States,Software & IT,Internship,5,26022.50,26025.00
+MATLAB,2024,Job Postings,United States,Software & IT,Mid-Senior level,117,94626.07,143047.22
+MATLAB,2024,Job Postings,United States,Software & IT,Not Specified,73,96701.01,149518.38
+Objective-C,2024,Job Postings,United States,Software & IT,Entry level,13,110492.50,204750.00
+Objective-C,2024,Job Postings,United States,Software & IT,Internship,1,,
+Objective-C,2024,Job Postings,United States,Software & IT,Mid-Senior level,13,85813.33,139358.33
+Objective-C,2024,Job Postings,United States,Software & IT,Not Specified,16,90022.50,162022.50
+PHP,2024,Job Postings,United States,Software & IT,Associate,7,62486.00,108288.00
+PHP,2024,Job Postings,United States,Software & IT,Director,1,,
+PHP,2024,Job Postings,United States,Software & IT,Entry level,40,71601.33,95735.50
+PHP,2024,Job Postings,United States,Software & IT,Internship,1,,
+PHP,2024,Job Postings,United States,Software & IT,Mid-Senior level,90,98044.30,124176.99
+PHP,2024,Job Postings,United States,Software & IT,Not Specified,78,102870.67,128805.33
+Perl,2024,Job Postings,United States,Software & IT,Associate,12,22033.80,52338.60
+Perl,2024,Job Postings,United States,Software & IT,Director,2,160650.00,209850.00
+Perl,2024,Job Postings,United States,Software & IT,Entry level,36,78031.33,124599.67
+Perl,2024,Job Postings,United States,Software & IT,Mid-Senior level,124,97760.85,143036.57
+Perl,2024,Job Postings,United States,Software & IT,Not Specified,74,103483.09,163487.54
+PowerShell,2024,Job Postings,United States,Software & IT,Associate,45,77975.00,112965.67
+PowerShell,2024,Job Postings,United States,Software & IT,Director,1,,
+PowerShell,2024,Job Postings,United States,Software & IT,Entry level,96,77724.75,99210.35
+PowerShell,2024,Job Postings,United States,Software & IT,Executive,5,249500.00,518300.00
+PowerShell,2024,Job Postings,United States,Software & IT,Internship,4,20.00,23.00
+PowerShell,2024,Job Postings,United States,Software & IT,Mid-Senior level,334,83509.50,113233.82
+PowerShell,2024,Job Postings,United States,Software & IT,Not Specified,130,75701.98,107730.29
+Python,2024,Job Postings,United States,Software & IT,Associate,217,55304.68,74710.17
+Python,2024,Job Postings,United States,Software & IT,Director,52,176211.59,249840.55
+Python,2024,Job Postings,United States,Software & IT,Entry level,612,86880.27,126673.15
+Python,2024,Job Postings,United States,Software & IT,Executive,22,195511.43,324998.57
+Python,2024,Job Postings,United States,Software & IT,Internship,44,19906.17,30582.92
+Python,2024,Job Postings,United States,Software & IT,Mid-Senior level,1816,106063.46,151404.41
+Python,2024,Job Postings,United States,Software & IT,Not Specified,1227,108905.48,170456.46
+R,2024,Job Postings,United States,Software & IT,Associate,172,71696.43,96398.72
+R,2024,Job Postings,United States,Software & IT,Director,84,152292.55,223625.08
+R,2024,Job Postings,United States,Software & IT,Entry level,556,71501.14,98928.64
+R,2024,Job Postings,United States,Software & IT,Executive,43,191907.14,284635.71
+R,2024,Job Postings,United States,Software & IT,Internship,27,11012.20,11223.00
+R,2024,Job Postings,United States,Software & IT,Mid-Senior level,918,91477.81,131327.59
+R,2024,Job Postings,United States,Software & IT,Not Specified,537,92349.49,140560.58
+Ruby,2024,Job Postings,United States,Software & IT,Associate,15,56102.43,100803.71
+Ruby,2024,Job Postings,United States,Software & IT,Director,5,184750.00,298850.00
+Ruby,2024,Job Postings,United States,Software & IT,Entry level,37,65484.69,88663.82
+Ruby,2024,Job Postings,United States,Software & IT,Executive,2,,
+Ruby,2024,Job Postings,United States,Software & IT,Mid-Senior level,135,113416.96,164053.61
+Ruby,2024,Job Postings,United States,Software & IT,Not Specified,65,107304.44,154600.71
+Rust,2024,Job Postings,United States,Software & IT,Associate,11,127507.50,173175.00
+Rust,2024,Job Postings,United States,Software & IT,Entry level,15,119009.38,176385.62
+Rust,2024,Job Postings,United States,Software & IT,Mid-Senior level,38,154858.15,240281.30
+Rust,2024,Job Postings,United States,Software & IT,Not Specified,27,129000.00,189644.44
+SQL,2024,Job Postings,United States,Software & IT,Associate,227,57774.07,73085.56
+SQL,2024,Job Postings,United States,Software & IT,Director,54,163180.79,207584.31
+SQL,2024,Job Postings,United States,Software & IT,Entry level,547,78459.21,108881.59
+SQL,2024,Job Postings,United States,Software & IT,Executive,8,237500.00,262500.00
+SQL,2024,Job Postings,United States,Software & IT,Internship,16,22.31,38.61
+SQL,2024,Job Postings,United States,Software & IT,Mid-Senior level,1838,81220.94,112082.53
+SQL,2024,Job Postings,United States,Software & IT,Not Specified,1130,94148.21,139494.66
+Scala,2024,Job Postings,United States,Software & IT,Associate,11,33387.00,46723.33
+Scala,2024,Job Postings,United States,Software & IT,Director,2,161300.00,209700.00
+Scala,2024,Job Postings,United States,Software & IT,Entry level,40,106139.88,149924.59
+Scala,2024,Job Postings,United States,Software & IT,Executive,1,,
+Scala,2024,Job Postings,United States,Software & IT,Internship,1,,
+Scala,2024,Job Postings,United States,Software & IT,Mid-Senior level,251,95146.12,137811.57
+Scala,2024,Job Postings,United States,Software & IT,Not Specified,67,102172.44,153592.00
+Shell,2024,Job Postings,United States,Software & IT,Associate,46,60178.61,89403.56
+Shell,2024,Job Postings,United States,Software & IT,Director,9,157433.33,245233.33
+Shell,2024,Job Postings,United States,Software & IT,Entry level,136,80966.40,113110.71
+Shell,2024,Job Postings,United States,Software & IT,Executive,2,,
+Shell,2024,Job Postings,United States,Software & IT,Internship,3,25.50,31.00
+Shell,2024,Job Postings,United States,Software & IT,Mid-Senior level,426,91476.20,127043.56
+Shell,2024,Job Postings,United States,Software & IT,Not Specified,239,98849.41,151203.18
+Swift,2024,Job Postings,United States,Software & IT,Associate,19,35358.50,48026.50
+Swift,2024,Job Postings,United States,Software & IT,Director,5,152100.00,284000.00
+Swift,2024,Job Postings,United States,Software & IT,Entry level,60,65978.71,103035.86
+Swift,2024,Job Postings,United States,Software & IT,Executive,2,171290.00,241860.00
+Swift,2024,Job Postings,United States,Software & IT,Mid-Senior level,70,88381.66,125690.66
+Swift,2024,Job Postings,United States,Software & IT,Not Specified,51,49214.08,117947.95
+TypeScript,2024,Job Postings,United States,Software & IT,Associate,29,75683.77,96525.92
+TypeScript,2024,Job Postings,United States,Software & IT,Director,5,197500.00,222500.00
+TypeScript,2024,Job Postings,United States,Software & IT,Entry level,64,98234.72,140070.00
+TypeScript,2024,Job Postings,United States,Software & IT,Executive,3,247500.00,270000.00
+TypeScript,2024,Job Postings,United States,Software & IT,Internship,2,,
+TypeScript,2024,Job Postings,United States,Software & IT,Mid-Senior level,287,110356.53,155503.54
+TypeScript,2024,Job Postings,United States,Software & IT,Not Specified,129,90398.20,131160.89
+Visual Basic,2024,Job Postings,United States,Software & IT,Associate,19,66461.43,90510.29
+Visual Basic,2024,Job Postings,United States,Software & IT,Director,4,180000.00,220000.00
+Visual Basic,2024,Job Postings,United States,Software & IT,Entry level,59,65388.64,101560.64
+Visual Basic,2024,Job Postings,United States,Software & IT,Internship,3,80000.00,80000.00
+Visual Basic,2024,Job Postings,United States,Software & IT,Mid-Senior level,88,76019.07,117379.94
+Visual Basic,2024,Job Postings,United States,Software & IT,Not Specified,44,85479.12,118177.08

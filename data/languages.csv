@@ -1,0 +1,345 @@
+name,category
+1C Enterprise,General Purpose
+ABAP,General Purpose
+AGS Script,General Purpose
+AIDL,General Purpose
+AL,General Purpose
+AMPL,General Purpose
+ANTLR,General Purpose
+APL,General Purpose
+ASL,General Purpose
+ASP.NET,General Purpose
+ActionScript,General Purpose
+Ada,General Purpose
+Agda,General Purpose
+Alloy,General Purpose
+AngelScript,General Purpose
+Apex,General Purpose
+AppleScript,General Purpose
+Arc,General Purpose
+AspectJ,General Purpose
+Assembly Language,Systems
+Asymptote,General Purpose
+Augeas,General Purpose
+AutoHotkey,General Purpose
+AutoIt,General Purpose
+Awk,General Purpose
+BASIC,General Purpose
+Ballerina,General Purpose
+Batchfile,General Purpose
+Beef,General Purpose
+Befunge,General Purpose
+Berry,General Purpose
+Bicep,General Purpose
+BitBake,General Purpose
+BlitzBasic,General Purpose
+Boo,General Purpose
+Boogie,General Purpose
+Brainfuck,General Purpose
+Brightscript,General Purpose
+C,Systems
+C#,Enterprise
+C++,Systems
+CAP CDS,General Purpose
+CLIPS,General Purpose
+CMake,General Purpose
+COBOL,Legacy
+CSS,Markup
+CUE,General Purpose
+CWeb,General Purpose
+Cadence,General Purpose
+Cairo,General Purpose
+Cap'n Proto,General Purpose
+CartoCSS,General Purpose
+Ceylon,General Purpose
+Chapel,General Purpose
+ChucK,General Purpose
+Clarion,General Purpose
+Clarity,General Purpose
+Classic ASP,General Purpose
+Clean,General Purpose
+Clojure,General Purpose
+CodeQL,General Purpose
+CoffeeScript,General Purpose
+ColdFusion,General Purpose
+Common Lisp,General Purpose
+Common Workflow Language,General Purpose
+Cool,General Purpose
+Coq,General Purpose
+Crystal,General Purpose
+Csound,General Purpose
+Cuda,General Purpose
+Cycript,General Purpose
+Cypher,General Purpose
+Cython,General Purpose
+D,General Purpose
+DIGITAL Command Language,General Purpose
+DM,General Purpose
+DTrace,General Purpose
+Dafny,General Purpose
+Dart,Mobile
+DataWeave,General Purpose
+Delphi/Object Pascal,Legacy
+DenizenScript,General Purpose
+Dhall,General Purpose
+Dockerfile,General Purpose
+Dylan,General Purpose
+E,General Purpose
+Earthly,General Purpose
+Eiffel,General Purpose
+Elixir,General Purpose
+Elm,General Purpose
+Elvish,General Purpose
+Emacs Lisp,General Purpose
+EmberScript,General Purpose
+Erlang,General Purpose
+Euphoria,General Purpose
+F#,General Purpose
+F*,General Purpose
+FLUX,General Purpose
+Factor,General Purpose
+Fantom,General Purpose
+Faust,General Purpose
+Fennel,General Purpose
+Filebench WML,General Purpose
+Fluent,General Purpose
+Forth,General Purpose
+Fortran,Scientific
+FreeBasic,General Purpose
+FreeMarker,General Purpose
+Frege,General Purpose
+G-code,General Purpose
+GAMS,General Purpose
+GAP,General Purpose
+GDB,General Purpose
+GDScript,General Purpose
+GLSL,General Purpose
+GSC,General Purpose
+Game Maker Language,General Purpose
+Genie,General Purpose
+Gherkin,General Purpose
+Gleam,General Purpose
+Gnuplot,General Purpose
+Go,Systems
+Golo,General Purpose
+Grace,General Purpose
+Groovy,Enterprise
+HCL,Infrastructure
+HLSL,General Purpose
+HTML/CSS,Markup
+Hack,General Purpose
+Harbour,General Purpose
+Haskell,General Purpose
+Haxe,General Purpose
+HiveQL,General Purpose
+HolyC,General Purpose
+Hy,General Purpose
+HyPhy,General Purpose
+IDL,General Purpose
+IGOR Pro,General Purpose
+Idris,General Purpose
+ImageJ Macro,General Purpose
+Ink,General Purpose
+Inno Setup,General Purpose
+Io,General Purpose
+Ioke,General Purpose
+Isabelle,General Purpose
+J,General Purpose
+JSONiq,General Purpose
+Janet,General Purpose
+Jasmin,General Purpose
+Java,Enterprise
+JavaScript,Web
+JetBrains MPS,General Purpose
+Jsonnet,General Purpose
+Julia,Scientific
+KRL,General Purpose
+Kaitai Struct,General Purpose
+KakouneScript,General Purpose
+Kotlin,Mobile
+LLVM,General Purpose
+LOLCODE,General Purpose
+LSL,General Purpose
+LabVIEW,General Purpose
+Lasso,General Purpose
+Lean,General Purpose
+Lex,General Purpose
+LilyPond,General Purpose
+Limbo,General Purpose
+LiveScript,General Purpose
+Logos,General Purpose
+LookML,General Purpose
+Lua,Scripting
+M,General Purpose
+M4,General Purpose
+MATLAB,Scientific
+MAXScript,General Purpose
+MLIR,General Purpose
+MQL4,General Purpose
+Makefile,General Purpose
+Mako,General Purpose
+Mathematica,General Purpose
+Max,General Purpose
+Mercury,General Purpose
+Meson,General Purpose
+Metal,General Purpose
+Modelica,General Purpose
+Modula-2,General Purpose
+Modula-3,General Purpose
+Module Management System,General Purpose
+Monkey C,General Purpose
+MoonScript,General Purpose
+Motoko,General Purpose
+Move,General Purpose
+NASL,General Purpose
+NCL,General Purpose
+NSIS,General Purpose
+Nasal,General Purpose
+Nearley,General Purpose
+Nemerle,General Purpose
+NetLogo,General Purpose
+NewLisp,General Purpose
+Nextflow,General Purpose
+Nim,General Purpose
+Nit,General Purpose
+Nix,General Purpose
+Nu,General Purpose
+OCaml,General Purpose
+ObjectScript,General Purpose
+Objective-C,Mobile
+Objective-C++,General Purpose
+Objective-J,General Purpose
+Odin,General Purpose
+Omgrofl,General Purpose
+Opa,General Purpose
+Open Policy Agent,General Purpose
+OpenEdge ABL,General Purpose
+OpenQASM,General Purpose
+OpenSCAD,General Purpose
+P4,General Purpose
+PDDL,General Purpose
+PEG.js,General Purpose
+PHP,Web
+PL/SQL,Database
+PLSQL,General Purpose
+PLpgSQL,General Purpose
+POV-Ray SDL,General Purpose
+Papyrus,General Purpose
+Pascal,General Purpose
+Pawn,General Purpose
+Perl,Scripting
+PicoLisp,General Purpose
+PigLatin,General Purpose
+Pike,General Purpose
+Pony,General Purpose
+Portugol,General Purpose
+PowerShell,Scripting
+Processing,General Purpose
+Procfile,General Purpose
+Prolog,Academic
+Promela,General Purpose
+Puppet,General Purpose
+PureBasic,General Purpose
+PureScript,General Purpose
+Python,General Purpose
+Q#,General Purpose
+QML,General Purpose
+QMake,General Purpose
+Qt Script,General Purpose
+R,Data Science
+REXX,General Purpose
+RPC,General Purpose
+Racket,General Purpose
+Ragel,General Purpose
+Raku,General Purpose
+Rascal,General Purpose
+ReScript,General Purpose
+Reason,General Purpose
+Rebol,General Purpose
+Red,General Purpose
+Ren'Py,General Purpose
+RenderScript,General Purpose
+Ring,General Purpose
+RobotFramework,General Purpose
+RouterOS Script,General Purpose
+Ruby,Web
+Rust,Systems
+SAS,General Purpose
+SMT,General Purpose
+SQF,General Purpose
+SQL,Database
+SQLPL,General Purpose
+SWIG,General Purpose
+Sage,General Purpose
+SaltStack,General Purpose
+Scala,Enterprise
+Scheme,General Purpose
+Scilab,General Purpose
+Scratch,Educational
+Self,General Purpose
+ShaderLab,General Purpose
+Shell,Scripting
+Shen,General Purpose
+Sieve,General Purpose
+Singularity,General Purpose
+Slash,General Purpose
+SmPL,General Purpose
+Smali,General Purpose
+Smalltalk,General Purpose
+Smarty,General Purpose
+Smithy,General Purpose
+Solidity,General Purpose
+SourcePawn,General Purpose
+Squirrel,General Purpose
+Stan,General Purpose
+Standard ML,General Purpose
+Starlark,General Purpose
+Stata,General Purpose
+SuperCollider,General Purpose
+Swift,Mobile
+SystemVerilog,General Purpose
+TLA,General Purpose
+TSQL,General Purpose
+Tcl,General Purpose
+Terra,General Purpose
+Thrift,General Purpose
+Turing,General Purpose
+TypeScript,Web
+UnrealScript,General Purpose
+V,General Purpose
+VBA,General Purpose
+VBScript,General Purpose
+VCL,General Purpose
+VHDL,General Purpose
+Vala,General Purpose
+Verilog,General Purpose
+Vim Script,General Purpose
+Visual Basic,Legacy
+Visual Basic .NET,General Purpose
+Visual Basic 6.0,General Purpose
+Vyper,General Purpose
+WebAssembly,General Purpose
+Witcher Script,General Purpose
+Wollok,General Purpose
+XC,General Purpose
+XQuery,General Purpose
+XS,General Purpose
+XSLT,General Purpose
+Xonsh,General Purpose
+Xtend,General Purpose
+YARA,General Purpose
+Yacc,General Purpose
+Yul,General Purpose
+ZAP,General Purpose
+Zeek,General Purpose
+ZenScript,General Purpose
+Zig,General Purpose
+eC,General Purpose
+jq,General Purpose
+mIRC Script,General Purpose
+mcfunction,General Purpose
+mupad,General Purpose
+nesC,General Purpose
+q,General Purpose
+sed,General Purpose
+xBase,General Purpose
